@@ -1,0 +1,12 @@
+.moi-div-one-class iframe {
+  gap: 20px;
+  width: 100%;
+  height: 60vh; /* Задайте нужную высоту */
+  border: none;
+}
+
+.moi-div-to-class iframe {
+  width: 100%;
+  height: 40vh; /* Задайте нужную высоту */
+  border: none;
+}
